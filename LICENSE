@@ -1,0 +1,36 @@
+LICENCIA DUAL - pfsense-config-migrator
+Copyright (c) 2026 [ChejovSuzdal(Acracio Guerrero)]
+
+Este software se distribuye bajo un modelo de licencia dual:
+
+1. LICENCIA COMUNITARIA / NO COMERCIAL (CC BY-NC-SA 4.0)
+Para uso personal, educativo, de investigación o interno sin fines comerciales, 
+este código se rige por la licencia Creative Commons Atribución-NoComercial-
+CompartirIgual 4.0 Internacional:
+https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es
+
+Bajo esta licencia usted es libre de:
+- Usar, copiar y redistribuir el material en cualquier medio o formato.
+- Adaptar, remezclar, transformar y crear a partir del material.
+
+Bajo los siguientes términos:
+- Atribución: Debe dar crédito de manera adecuada ("Basado en el trabajo de 
+  [Tu Nombre o Usuario de GitHub]"), brindar un enlace a este repositorio e 
+  indicar si se han realizado cambios.
+- No Comercial: No puede hacer uso del material con propósitos comerciales sin 
+  obtener previamente una licencia comercial del autor.
+- Compartir Igual: Si remezcla, transforma o crea a partir del material, debe 
+  distribuir su contribución bajo la misma licencia del original.
+
+2. LICENCIA COMERCIAL
+Si desea utilizar este software con fines comerciales, integrarlo en productos 
+o servicios de pago (incluyendo servicios gestionados MSP o consultoría comercial 
+a terceros), o redistribuirlo bajo términos distintos a los anteriores, debe 
+contactar con el autor para acordar una licencia comercial:
+
+Contacto: [agr.suzdal@gmail.com]
+
+EXENCIÓN DE GARANTÍA:
+EL SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O 
+IMPLÍCITA. EN NINGÚN CASO EL AUTOR SERÁ RESPONSABLE DE RECLAMACIONES, DAÑOS, 
+PÉRDIDA DE DATOS O INTERRUPCIONES DE RED DERIVADAS DEL USO DE ESTOS SCRIPTS.
